@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build/
+*.spec
+db_config.json
+dist/db_config.json
+.venv/
+venv/
