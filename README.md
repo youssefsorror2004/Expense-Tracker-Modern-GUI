@@ -15,10 +15,18 @@ A desktop Personal Expense Tracker built with **Python**, **Tkinter**, and **MyS
 ## Screenshots
 
 ### Main Dashboard
-[screenshots/main_window.png]
+<img width="1916" height="987" alt="Screenshot 2026-12-29 194814" src="https://github.com/user-attachments/assets/f353694d-ef83-4f14-a019-1f896156dde8" />
+
+
+### Add New Object
+<img width="1917" height="982" alt="Screenshot 2026-12-29 195106" src="https://github.com/user-attachments/assets/ecf3ac44-d15f-4d67-826c-b9489a36b623" />
+
+
+
 
 ### Yearly Spending Chart
-[screenshots/yearly_chart.png]
+<img width="1917" height="982" alt="Screenshot 2026-12-29 195106" src="https://github.com/user-attachments/assets/1eaa6d19-640d-4817-bc2f-f4a1b310c5a8" />
+
 
 ## Architecture & Design
 
@@ -32,24 +40,26 @@ A desktop Personal Expense Tracker built with **Python**, **Tkinter**, and **MyS
 ## UML Diagrams
 
 ### Use Case Diagram
-[uml/use_case_diagram.png]
+<img width="1875" height="1275" alt="Use Case Digrame" src="https://github.com/user-attachments/assets/b1e38ef5-fa8b-4da3-aa78-b96e70d92e82" />
 
 ### Class Diagram
-[uml/class_diagram.png]
+<img width="2400" height="1575" alt="Class Digrame" src="https://github.com/user-attachments/assets/8b501c0f-4f81-46d1-8064-67c34e39ed31" />
+
 
 ### Sequence Diagram (Add Expense Flow)
-[uml/sequence_diagram.png]
+<img width="2475" height="1463" alt="Sequance Digrame" src="https://github.com/user-attachments/assets/84fbcdc5-d26f-4515-942d-b8a6e773aa1d" />
+
 
 ## Setup & How to Run
 
-### 1. Set Up the MySQL Database
+### 1. Set Up the MySQL Database (Required for Both Options)
 1. Open **MySQL Workbench** and connect to your local MySQL server.
 2. Open and run `database/schema.sql` to create the `expense_tracker_db` database and tables.
 
 ### 2. Configure Your MySQL Username & Password (Important)
 Each user must enter their own local MySQL **username** and **password** before using the app.
 
-When you run the app for the first time, it creates a `db_config.json` file automatically (next to `ExpenseTracker.exe` or in the project root). Open `db_config.json` and update `"user"` and `"password"` with your own MySQL credentials:
+When you run the app for the first time, it automatically creates a `db_config.json` file (next to `ExpenseTracker.exe` or in the project root). Open `db_config.json` and replace the values with your own MySQL credentials:
 
 ```json
 {
@@ -59,3 +69,31 @@ When you run the app for the first time, it creates a `db_config.json` file auto
     "database": "expense_tracker_db",
     "port": 3306
 }
+```
+
+### Run the Application
+
+**Option A — Run the `.exe` directly (Windows — No Python or `pip` required):**
+All required Python libraries are already bundled inside the `.exe`.
+1. Open the `dist/` folder and run `ExpenseTracker.exe`.
+2. Update `db_config.json` (created next to the `.exe`) with your MySQL username and password.
+3. Launch `ExpenseTracker.exe` again.
+
+**Option B — Run from Python source (`pip` required):**
+If you want to run the source code directly, install the required MySQL driver first:
+
+```bash
+pip install -r requirements.txt
+```
+
+Or install it directly:
+
+```bash
+pip install mysql-connector-python
+```
+
+Then run:
+
+```bash
+python main.py
+```
