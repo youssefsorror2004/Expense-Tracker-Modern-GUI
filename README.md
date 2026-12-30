@@ -19,7 +19,8 @@ A desktop Personal Expense Tracker built with **Python**, **Tkinter**, and **MyS
 
 
 ### Add New Object
-<img width="1917" height="982" alt="Screenshot 2026-12-29 195106" src="https://github.com/user-attachments/assets/ecf3ac44-d15f-4d67-826c-b9489a36b623" />
+<img width="1916" height="992" alt="Screenshot 2026-12-29 195035" src="https://github.com/user-attachments/assets/827e1de3-0a83-417c-8857-3e8e8a921c31" />
+
 
 
 
