@@ -72,7 +72,7 @@ When you run the app for the first time, it automatically creates a `db_config.j
 }
 ```
 
-### Run the Application
+## Run the Application
 
 **Option A — Run the `.exe` directly (Windows — No Python or `pip` required):**
 All required Python libraries are already bundled inside the `.exe`.
